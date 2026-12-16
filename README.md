@@ -30,10 +30,13 @@ These match hyprmon's current defaults, so the muscle memory carries over.
 
 The engine must be enabled (it receives the commands), but its OWN built-in
 hotkeys must be off while mac-keys runs: the two default to the same combos —
-the engine's swap is mac-keys' focus and vice versa — and Cinnamon refuses
-double registrations. In the engine's Configure dialog uncheck "Register the
-strip hotkeys", or install the engine with `./install.sh --no-hotkeys` (seeds
-enableHotkeys off). Every binding here is rebindable in mac-keys' own settings.
+the engine's swap is mac-keys' focus and vice versa — and Cinnamon gives one
+owner per combo, dropping the second registration silently. `./install.sh`
+detects this and offers to flip the engine's `enableHotkeys` off for you
+(`--engine-keyless` to force it non-interactively, `--keep-engine-hotkeys`
+to leave it alone). You can also uncheck "Register the strip hotkeys" in the
+engine's Configure dialog, or install the engine with `./install.sh
+--no-hotkeys`. Every binding here is rebindable in mac-keys' own settings.
 
 Commands sent while the engine is off are dropped by the stale guard (or land
 on its next load within 10 s).
@@ -41,10 +44,10 @@ on its next load within 10 s).
 ## Install
 
 1. Clone or download this folder.
-2. Symlink it as `~/.local/share/cinnamon/extensions/mac-keys@shirono`
-   (copying the folder there works too).
-3. Enable it in Cinnamon → Extensions ("Expansion Settings") and restart
-   Cinnamon.
+2. `./install.sh` — copies into Cinnamon's extensions dir and enables it
+   (`--symlink` for dev mode, `--remove` to uninstall). The installer also
+   runs the hotkey-owner guard above.
+3. Restart Cinnamon (X11): `cinnamon --replace`.
 4. `targetUuid` in the settings only matters if you renamed the engine; the
    default `omarchy-scrolling-tile@shirono` is right for the stock engine.
 
