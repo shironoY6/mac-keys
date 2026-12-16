@@ -1,0 +1,98 @@
+{
+  "targetUuid": {
+    "type": "entry",
+    "default": "omarchy-scrolling-tile@shirono",
+    "description": "Engine extension that receives the commands",
+    "tooltip": "The scrolling-strip engine's UUID. Commands are written to ~/.config/<uuid>/hooks/command.json. mac-keys performs no tiling itself."
+  },
+  "focusLeftHotkey": {
+    "type": "keybinding",
+    "default": "<Super><Shift>Left",
+    "description": "Focus strip window to the left"
+  },
+  "focusRightHotkey": {
+    "type": "keybinding",
+    "default": "<Super><Shift>Right",
+    "description": "Focus strip window to the right"
+  },
+  "swapLeftHotkey": {
+    "type": "keybinding",
+    "default": "<Super><Alt>Left",
+    "description": "Swap strip order with the window to the left"
+  },
+  "swapRightHotkey": {
+    "type": "keybinding",
+    "default": "<Super><Alt>Right",
+    "description": "Swap strip order with the window to the right"
+  },
+  "growLeftHotkey": {
+    "type": "keybinding",
+    "default": "<Super><Control>Left",
+    "description": "Grow focused window width (neighbours are pushed away)"
+  },
+  "growRightHotkey": {
+    "type": "keybinding",
+    "default": "<Super><Control>Right",
+    "description": "Grow focused window width (neighbours are pushed away)"
+  },
+  "shrinkLeftHotkey": {
+    "type": "keybinding",
+    "default": "<Super><Control><Shift>Left",
+    "description": "Shrink focused window width (neighbours follow)"
+  },
+  "shrinkRightHotkey": {
+    "type": "keybinding",
+    "default": "<Super><Control><Shift>Right",
+    "description": "Shrink focused window width (neighbours follow)"
+  },
+  "scrollingToggleHotkey": {
+    "type": "keybinding",
+    "default": "<Super>l",
+    "description": "Toggle scrolling strip layout for the focused window's monitor"
+  },
+  "revealEdgeHotkey": {
+    "type": "keybinding",
+    "default": "<Super><Control>r",
+    "description": "Shrink the visible windows by the smallest amount that reveals the off-view window's band at the edge"
+  },
+  "openTerminalHotkey": {
+    "type": "keybinding",
+    "default": "<Super>Return",
+    "description": "Open a new terminal on the focused monitor and tile it into the strip"
+  },
+  "tilingToggleHotkey": {
+    "type": "keybinding",
+    "default": "<Super>t",
+    "description": "Toggle engine tiling on the current workspace"
+  },
+  "gapsToggleHotkey": {
+    "type": "keybinding",
+    "default": "<Super>g",
+    "description": "Toggle gaps on/off on the current workspace (tiling-enabled only)"
+  },
+  "retileHotkey": {
+    "type": "keybinding",
+    "default": "<Super><Shift>t",
+    "description": "Force re-tile the strip on the current workspace"
+  },
+  "resetHotkey": {
+    "type": "keybinding",
+    "default": "<Super><Shift>r",
+    "description": "Reset strip order and widths on the current workspace"
+  },
+  "floatToggleHotkey": {
+    "type": "keybinding",
+    "default": "<Super>v",
+    "description": "Toggle floating for the focused window"
+  },
+  "defloatAllHotkey": {
+    "type": "keybinding",
+    "default": "<Super><Shift>v",
+    "description": "Drop all engine-floating windows back into the strip"
+  },
+  "showStatusHotkey": {
+    "type": "keybinding",
+    "default": "<Super><Shift>s",
+    "description": "Show the engine status for the current workspace (notification)"
+  }
+}

@@ -1,0 +1,56 @@
+# mac-keys
+
+Mac-style Cmd hotkey front-end for the
+[omarchy-scrolling-tile](https://github.com/shironoY6/omarchy-scrolling-tile)
+scrolling-strip tiling engine. Super = Cmd. It performs no tiling itself:
+every press writes one JSON command to the engine's hooks dir
+(`~/.config/<targetUuid>/hooks/command.json`, default target
+`omarchy-scrolling-tile@shirono`), consumed by the engine's 100 ms poll with a
+10 s stale guard, so a press during a reload cannot fire later.
+
+Plain `Super+arrow` is deliberately NOT used: Cinnamon's window snapping owns
+it. The strip hotkeys are the modifier variants:
+
+| action | default |
+|---|---|
+| focus neighbor | `<Super><Shift>Left/Right` |
+| swap order with neighbor | `<Super><Alt>Left/Right` |
+| grow / shrink focused width | `<Super><Control>Left/Right` / `<Super><Control><Shift>Left/Right` |
+| toggle scrolling strip | `<Super>l` |
+| reveal edge (one press) | `<Super><Control>r` |
+| open terminal | `<Super>Return` |
+| toggle tiling / gaps | `<Super>t` / `<Super>g` |
+| force retile / reset | `<Super><Shift>t` / `<Super><Shift>r` |
+| float / defloat | `<Super>v` / `<Super><Shift>v` |
+| show status | `<Super><Shift>s` |
+
+These match hyprmon's current defaults, so the muscle memory carries over.
+
+## One hotkey owner at a time
+
+The engine must be enabled (it receives the commands), but its OWN built-in
+hotkeys must be off while mac-keys runs: the two default to the same combos —
+the engine's swap is mac-keys' focus and vice versa — and Cinnamon refuses
+double registrations. In the engine's Configure dialog uncheck "Register the
+strip hotkeys", or install the engine with `./install.sh --no-hotkeys` (seeds
+enableHotkeys off). Every binding here is rebindable in mac-keys' own settings.
+
+Commands sent while the engine is off are dropped by the stale guard (or land
+on its next load within 10 s).
+
+## Install
+
+1. Clone or download this folder.
+2. Symlink it as `~/.local/share/cinnamon/extensions/mac-keys@shirono`
+   (copying the folder there works too).
+3. Enable it in Cinnamon → Extensions ("Expansion Settings") and restart
+   Cinnamon.
+4. `targetUuid` in the settings only matters if you renamed the engine; the
+   default `omarchy-scrolling-tile@shirono` is right for the stock engine.
+
+## License & attribution
+
+GPL-3.0 — see [LICENSE](LICENSE). The hotkey defaults follow
+[hyprmon](https://github.com/og-yona/hyprmon) by og-yona. Companion front-end
+to [omarchy-scrolling-tile](https://github.com/shironoY6/omarchy-scrolling-tile),
+modified and extended by shirono, 2026.

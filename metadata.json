@@ -1,0 +1,16 @@
+{
+    "cinnamon-version": [
+        "6.2",
+        "6.4",
+        "6.6"
+    ],
+    "uuid": "mac-keys@shirono",
+    "name": "mac-keys",
+    "description": "Mac-style Cmd hotkey front-end for the omarchy-scrolling-tile engine: focus/swap/grow/shrink the strip, reveal the edge window, open a terminal, toggle tiling/gaps/scrolling. Registers the keybindings only; commands go to the engine through file IPC.",
+    "version": "0.704",
+    "multiversion": false,
+    "url": "https://github.com/shironoY6/mac-keys",
+    "license": "GPL-3.0",
+    "author": "shirono",
+    "last-edited": 1773088429
+}
