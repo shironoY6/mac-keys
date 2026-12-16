@@ -1,10 +1,10 @@
 /* extension.js */
-// mac-keys — Mac-style Cmd hotkey front-end for the omarchy-scrolling-tile
+// mac-keys — Mac-style hotkey front-end for the omarchy-scrolling-tile
 // engine. It performs no tiling: every press writes one command to the
 // engine's hooks dir (~/.config/<targetUuid>/hooks/command.json), consumed by
-// the engine's 100 ms poll. Super is the Cmd key. Plain Super+arrow is left
-// free on purpose: Cinnamon's window snapping owns it, so the strip hotkeys
-// use modifier variants (Shift/Alt/Control).
+// the engine's 100 ms poll. Super is the modifier for every binding. Plain
+// Super+arrow is left free on purpose: Cinnamon's window snapping owns it,
+// so the strip hotkeys use modifier variants (Shift/Alt/Control).
 
 const Settings = imports.ui.settings;
 const { MacKeys } = require('./hotkeys');

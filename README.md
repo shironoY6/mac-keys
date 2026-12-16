@@ -1,8 +1,9 @@
 # mac-keys
 
-Mac-style Cmd hotkey front-end for the
+Mac-style hotkey front-end for the
 [omarchy-scrolling-tile](https://github.com/shironoY6/omarchy-scrolling-tile)
-scrolling-strip tiling engine. Super = Cmd. It performs no tiling itself:
+scrolling-strip tiling engine. Super is the modifier for every binding —
+which physical key that is depends on your keyboard. It performs no tiling itself:
 every press writes one JSON command to the engine's hooks dir
 (`~/.config/<targetUuid>/hooks/command.json`, default target
 `omarchy-scrolling-tile@shirono`), consumed by the engine's 100 ms poll with a
@@ -24,7 +25,9 @@ it. The strip hotkeys are the modifier variants:
 | float / defloat | `<Super>v` / `<Super><Shift>v` |
 | show status | `<Super><Shift>s` |
 
-These match hyprmon's current defaults, so the muscle memory carries over.
+These match hyprmon's current defaults, so the muscle memory carries over —
+one exception: show status is `<Super><Shift>s`, following the engine's own
+default (hyprmon uses `<Super>h` there).
 
 ## One hotkey owner at a time
 

@@ -2,7 +2,7 @@
 set -euo pipefail
 # mac-keys installer (Cinnamon extension)
 # File: install.sh
-# Brief: Installs the Mac-style Cmd hotkey front-end for the
+# Brief: Installs the Mac-style hotkey front-end for the
 #        omarchy-scrolling-tile scrolling-strip engine.
 #
 # Usage:

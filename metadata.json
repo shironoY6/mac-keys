@@ -6,7 +6,7 @@
     ],
     "uuid": "mac-keys@shirono",
     "name": "mac-keys",
-    "description": "Mac-style Cmd hotkey front-end for the omarchy-scrolling-tile engine: focus/swap/grow/shrink the strip, reveal the edge window, open a terminal, toggle tiling/gaps/scrolling. Registers the keybindings only; commands go to the engine through file IPC.",
+    "description": "Mac-style hotkey front-end for the omarchy-scrolling-tile engine: focus/swap/grow/shrink the strip, reveal the edge window, open a terminal, toggle tiling/gaps/scrolling. Registers the keybindings only; commands go to the engine through file IPC.",
     "version": "0.704",
     "multiversion": false,
     "url": "https://github.com/shironoY6/mac-keys",
